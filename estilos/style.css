@@ -34,6 +34,8 @@ header {
     display: flex;
     justify-content: flex-end;
     align-items: center;
+    position: sticky;
+    top: 0;
 }
 
 nav#menu ul {
