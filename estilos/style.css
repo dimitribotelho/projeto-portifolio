@@ -21,8 +21,6 @@ body {
     color: var(--texto);
 }
 
-/* TEMA ESCURO */
-
 body.escuro {
     --fundop: #121212;
     --texto: #eeeeee;
@@ -34,8 +32,6 @@ body.escuro {
     background-color: var(--fundop);
     color: var(--texto);
 }
-
-/* MENU */
 
 header {
     background-color: var(--destaque);
@@ -69,8 +65,6 @@ nav#menu a:hover {
     color: var(--fundop);
 }
 
-/* CONTEÚDO PRINCIPAL */
-
 main {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
@@ -81,8 +75,6 @@ main {
 
     margin: 20px auto;
 }
-
-/* APRESENTAÇÃO */
 
 section#ficha {
     background-color: var(--fundo);
@@ -111,8 +103,6 @@ section#ficha h1 {
     text-align: center;
 }
 
-/* REDES SOCIAIS */
-
 div#social {
     display: flex;
     justify-content: center;
@@ -132,8 +122,6 @@ div#social a:hover {
     color: var(--destaquein);
 }
 
-/* ARTIGOS */
-
 article {
     background-color: var(--fundo);
     padding: 20px;
@@ -145,8 +133,6 @@ article h2 {
     color: var(--destaque);
     margin-bottom: 20px;
 }
-
-/* SKILLS */
 
 #skills .lista-skills {
     display: grid;
@@ -186,8 +172,6 @@ article h2 {
     border-radius: 4px;
 }
 
-/* FORMAÇÃO */
-
 #forma {
     display: flex;
     flex-direction: column;
@@ -226,8 +210,6 @@ article h2 {
     color: var(--texto);
 }
 
-/* PROJETOS */
-
 #projetos {
     display: flex;
     flex-direction: column;
@@ -238,13 +220,10 @@ article h2 {
     display: flex;
     flex-direction: column;
     gap: 15px;
-
     background-color: var(--fundop);
     padding: 15px;
     border-radius: 10px;
-
     border-left: 5px solid var(--destaquein);
-
     transition: border-color 0.5s, border-width 0.5s;
 }
 
@@ -257,8 +236,8 @@ article h2 {
     width: 100%;
     aspect-ratio: 16 / 9;
     object-fit: cover;
-    border-radius: 8px;
-}
+    border-radius: 8px;}
+    
 
 #projetos .info {
     display: flex;
@@ -280,8 +259,6 @@ article h2 {
     cursor: pointer;
 }
 
-/* RODAPÉ */
-
 footer {
     background-color: var(--destaque);
     color: var(--textoin);
@@ -299,18 +276,12 @@ footer a:hover {
     color: var(--destaquein);
 }
 
-/* RESPONSIVIDADE */
-
 @media screen and (min-width: 768px) {
-
-    /* SKILLS */
 
     #skills .lista-skills {
         grid-template-columns: 1fr 1fr;
         column-gap: 30px;
     }
-
-    /* PROJETOS */
 
     #projetos .projeto {
         flex-direction: row-reverse;
@@ -331,8 +302,6 @@ footer a:hover {
     }
 
 }
-
-/* TELAS PEQUENAS */
 
 @media screen and (max-width: 480px) {
 
