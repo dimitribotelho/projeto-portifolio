@@ -1,6 +1,4 @@
 
-/* CONFIGURAÇÕES GERAIS */
-
 * {
     margin: 0;
     padding: 0;
@@ -23,6 +21,19 @@ body {
     color: var(--texto);
 }
 
+/* TEMA ESCURO */
+
+body.escuro {
+    --fundop: #121212;
+    --texto: #eeeeee;
+    --textoin: #ffffff;
+    --fundo: #1e1e1e;
+    --destaque: #3399ff;
+    --destaquein: #66bbff;
+
+    background-color: var(--fundop);
+    color: var(--texto);
+}
 
 /* MENU */
 
@@ -58,7 +69,6 @@ nav#menu a:hover {
     color: var(--fundop);
 }
 
-
 /* CONTEÚDO PRINCIPAL */
 
 main {
@@ -71,7 +81,6 @@ main {
 
     margin: 20px auto;
 }
-
 
 /* APRESENTAÇÃO */
 
@@ -102,7 +111,6 @@ section#ficha h1 {
     text-align: center;
 }
 
-
 /* REDES SOCIAIS */
 
 div#social {
@@ -124,7 +132,6 @@ div#social a:hover {
     color: var(--destaquein);
 }
 
-
 /* ARTIGOS */
 
 article {
@@ -138,7 +145,6 @@ article h2 {
     color: var(--destaque);
     margin-bottom: 20px;
 }
-
 
 /* SKILLS */
 
@@ -180,7 +186,6 @@ article h2 {
     border-radius: 4px;
 }
 
-
 /* FORMAÇÃO */
 
 #forma {
@@ -220,7 +225,6 @@ article h2 {
 #forma .titulacao {
     color: var(--texto);
 }
-
 
 /* PROJETOS */
 
@@ -276,7 +280,6 @@ article h2 {
     cursor: pointer;
 }
 
-
 /* RODAPÉ */
 
 footer {
@@ -295,7 +298,6 @@ footer a {
 footer a:hover {
     color: var(--destaquein);
 }
-
 
 /* RESPONSIVIDADE */
 
@@ -329,7 +331,6 @@ footer a:hover {
     }
 
 }
-
 
 /* TELAS PEQUENAS */
 
